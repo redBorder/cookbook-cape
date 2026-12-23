@@ -1,6 +1,14 @@
 cookbook-cape CHANGELOG
 ===============
 
+## 1.0.0
+
+  - Miguel Negrón
+    - [beb793d] Merge pull request #3 from redBorder/improvement/#27292_remove_consul
+  - manegron
+    - [beb793d] Merge pull request #3 from redBorder/improvement/#27292_remove_consul
+    - [fa45bcc] Remove consul dependencies
+
 ## 0.1.1
 
   - manegron
