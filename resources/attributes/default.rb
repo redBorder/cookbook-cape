@@ -1,8 +1,4 @@
 # Services
-default['cape']['cape']['registered'] = false
-default['cape']['cape-rooter']['registered'] = false
-default['cape']['cape-processor']['registered'] = false
-default['cape']['cape-web']['registered'] = false
 
 # Libvirtd performance values
 default[:redborder][:cape][:libvirtd_max_clients] = node['cpu']['total'] * 8
