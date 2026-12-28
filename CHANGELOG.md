@@ -1,6 +1,13 @@
 cookbook-cape CHANGELOG
 ===============
 
+## 1.0.1
+
+  - Miguel Negrón
+    - [a0e00f5] Merge pull request #4 from redBorder/feature/sbom
+  - manegron
+    - [a0e00f5] Generate the SBOM and the vulnerability report of each release
+
 ## 1.0.0
 
   - Miguel Negrón
