@@ -1,6 +1,13 @@
 cookbook-cape CHANGELOG
 ===============
 
+## 1.0.2
+
+  - Miguel Negrón
+    - [fc5a909] Merge pull request #5 from redBorder/improvement/#27985_pin_ci_tools
+  - manegron
+    - [8682f03] Pin the CI tools and restrict the workflow token
+
 ## 1.0.1
 
   - Miguel Negrón
