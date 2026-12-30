@@ -1,6 +1,13 @@
 cookbook-cape CHANGELOG
 ===============
 
+## 1.0.4
+
+  - Miguel Negrón
+    - [b817eba] Merge pull request #10 from redBorder/improvement/#28026_cookbook_sbom_deps
+  - manegron
+    - [e42cc39] Add the cookbook dependencies and the installed packages to the SBOM
+
 ## 1.0.3
 
   - Miguel Negrón
