@@ -1,6 +1,13 @@
 cookbook-cape CHANGELOG
 ===============
 
+## 1.0.3
+
+  - Miguel Negrón
+    - [9da1ff4] Merge pull request #9 from redBorder/improvement/#28023_actions_node24
+  - manegron
+    - [583a4aa] Update the pinned actions to their Node 24 versions
+
 ## 1.0.2
 
   - Miguel Negrón
